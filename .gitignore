@@ -1,0 +1,30 @@
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Streamlit local config/cache
+.streamlit/
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
+
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
